@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bryan Ramirez portfolio: UC San Diego machine learning student building AI, data, and software projects.">
+  <meta name="description" content="Bryan Ramirez, UC San Diego Cognitive Science graduate and Handshake AI Fellow. Projects in AI evaluation, data analysis, and software development.">
   <title>Bryan Ramirez | Portfolio</title>
   <style>
     :root {
@@ -380,6 +380,22 @@
       margin-top: 14px;
     }
 
+    .experience-role {
+      max-width: 720px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .experience-role h3 {
+      font-size: 20px;
+    }
+
+    .experience-meta {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
     .course-list {
       display: flex;
       flex-wrap: wrap;
@@ -413,59 +429,25 @@
     }
 
     .project-art {
-      min-height: 360px;
-      position: relative;
-      overflow: hidden;
-      background:
-        linear-gradient(rgba(87, 145, 244, 0.08) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(87, 145, 244, 0.08) 1px, transparent 1px),
-        linear-gradient(135deg, rgba(87, 145, 244, 0.14), rgba(102, 179, 148, 0.08)),
-        #09111d;
-      background-size: 38px 38px, 38px 38px, auto, auto;
+      display: grid;
+      align-content: center;
+      gap: 12px;
+      padding: 24px;
+      margin: 0;
+      background: #09111d;
     }
 
-    .project-art::before {
-      content: "";
-      position: absolute;
-      left: 34px;
-      right: 34px;
-      top: 46px;
-      height: 150px;
-      border: 1px solid rgba(135, 158, 205, 0.2);
-      border-radius: 12px;
-      background:
-        linear-gradient(rgba(233, 238, 248, 0.16), rgba(233, 238, 248, 0.16)) 24px 28px / 58% 2px no-repeat,
-        linear-gradient(rgba(102, 179, 148, 0.42), rgba(102, 179, 148, 0.42)) 24px 68px / 78% 2px no-repeat,
-        linear-gradient(rgba(87, 145, 244, 0.45), rgba(87, 145, 244, 0.45)) 24px 108px / 48% 2px no-repeat,
-        rgba(7, 12, 20, 0.5);
-      box-shadow:
-        0 24px 60px rgba(0, 0, 0, 0.24),
-        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    .project-art img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 8 / 5;
+      object-fit: contain;
+      border-radius: 8px;
     }
 
-    .art-label {
-      position: absolute;
-      left: 26px;
-      right: 26px;
-      bottom: 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
-      gap: 18px;
-      z-index: 2;
-    }
-
-    .art-label strong {
-      font-size: clamp(34px, 5vw, 64px);
-      line-height: 0.92;
-    }
-
-    .art-label span {
-      max-width: 150px;
-      color: var(--soft);
-      text-align: right;
-      font-size: 12px;
-      font-weight: 850;
+    .project-art figcaption {
+      color: var(--muted);
+      font-size: 13px;
     }
 
     .project-body {
@@ -650,8 +632,17 @@
         width: min(100% - 28px, var(--max));
       }
 
-      .nav-links a {
-        display: none;
+      .nav-inner {
+        gap: 10px;
+      }
+
+      .nav-links {
+        gap: 7px;
+        font-size: 12px;
+      }
+
+      .logo {
+        font-size: 20px;
       }
 
       section {
@@ -692,6 +683,7 @@
       <a class="logo" href="#top">BR<span>.</span></a>
       <div class="nav-links">
         <a href="#about">About</a>
+        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
@@ -703,12 +695,12 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="badge">UC San Diego | Cognitive Science | Class of 2026</div>
+          <div class="badge">Handshake AI Fellow | UC San Diego graduate</div>
           <h1>Bryan<br>Ramirez<span class="accent">.</span></h1>
-          <p class="hero-title">Cognitive Science @ UCSD - Machine Learning & Neurocomputation</p>
+          <p class="hero-title">AI evaluation, data analysis, and software projects</p>
           <p class="hero-copy">
-            I build practical projects across AI/ML, data analysis, and browser-based software. My work focuses on
-            structuring messy problems, testing outputs carefully, and explaining technical results clearly.
+            I evaluate AI outputs through the Handshake AI Fellowship and build projects in Python, Excel, and
+            JavaScript. I enjoy investigating errors, testing changes, and explaining what the results support.
           </p>
           <div class="actions">
             <a class="btn" href="resume.pdf">Resume</a>
@@ -722,15 +714,14 @@
       <div class="container about-grid">
         <div class="about-copy">
           <p class="label">About</p>
-          <h2>Building practical technical range.</h2>
+          <h2>Cognitive Science at UC San Diego</h2>
           <p>
-            I am a UC San Diego Cognitive Science student specializing in Machine Learning and Neurocomputation.
-            My work sits around AI/ML, data analysis, software development, technical documentation, and workflow improvement.
+            I graduated in June 2026 with a B.S. in Cognitive Science, specializing in Machine Learning &amp;
+            Neurocomputation, and a minor in Economics.
           </p>
           <p>
-            I work best when the problem starts messy and the goal is to turn it into something structured,
-            testable, and useful. Recent work includes computer vision benchmarking, health-focused data analysis,
-            model evaluation, EEG analysis, and a JavaScript browser game.
+            My projects include benchmarking computer vision models, analyzing air quality and health data,
+            building an Excel dashboard, and debugging a browser game.
           </p>
         </div>
 
@@ -755,6 +746,26 @@
       </div>
     </section>
 
+    <section id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="label">Experience</p>
+            <h2>Handshake AI Fellowship</h2>
+          </div>
+        </div>
+        <div class="experience-role">
+          <h3>AI Trainer</h3>
+          <p class="experience-meta">Contract &middot; Remote &middot; June 2026 &ndash; Present</p>
+          <ul class="bullet-list">
+            <li>Compare AI responses and assess how well each meets the task requirements.</li>
+            <li>Contribute to software evaluation, information retrieval, and reasoning tasks.</li>
+            <li>Write questions about videos, review and edit captions, and complete reasoning tasks involving images.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <section id="projects">
       <div class="container">
         <div class="section-head">
@@ -763,23 +774,22 @@
             <h2>Selected technical projects.</h2>
           </div>
           <p class="section-copy">
-            Completed projects across AI, data analysis, and software development.
+            AI, data analysis, and software projects.
           </p>
         </div>
 
         <article class="project-featured">
-          <div class="project-art">
-            <div class="art-label">
-              <strong>300<br>frames</strong>
-              <span>YOLOv8 vs Faster R-CNN vs DETR</span>
-            </div>
-          </div>
+          <figure class="project-art">
+            <img src="https://raw.githubusercontent.com/BryanR-17/Object-Detection-Benchmark/main/results/figures/fps_comparison.png"
+                 alt="Benchmark chart comparing inference speed across YOLOv8, Faster R-CNN, and DETR" loading="lazy">
+            <figcaption>Inference speed comparison across three object detection models.</figcaption>
+          </figure>
           <div class="project-body">
             <p class="label">Featured Project</p>
             <h3>Object Detection Benchmark</h3>
             <p>
-              Compared three object detection architectures on 300 Pascal VOC images, measuring runtime,
-              average inference time, and frames per second to understand practical deployment tradeoffs.
+              Compared three pretrained object detection models on a Pascal VOC image subset, measuring runtime,
+              average inference time, and frames per second to compare inference speed.
             </p>
             <ul class="bullet-list">
               <li>Benchmarked YOLOv8, Faster R-CNN, and DETR using pretrained models.</li>
@@ -860,6 +870,35 @@
             <a class="project-link" href="https://github.com/BryanR-17/flappy_era_beta" target="_blank" rel="noopener">View repository -&gt;</a>
           </article>
 
+          <article class="project-card">
+            <div class="project-num">05</div>
+            <h3>Consumer Complaint Operations Dashboard</h3>
+            <p>
+              Organized 29,756 California credit card complaint records from the CFPB and built an Excel dashboard
+              for monthly trends, recurring issues, and timely response rates. Documented data cleaning and metric definitions.
+            </p>
+            <div class="course-list">
+              <span class="tag">Excel</span>
+              <span class="tag">PivotTables</span>
+              <span class="tag">Data Quality</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-num">06 &middot; In progress</div>
+            <h3>Consensus Console</h3>
+            <p>
+              Python and JavaScript prototype for comparing responses from multiple LLM providers. The repository
+              includes mock tests for provider failures; live API calls have not yet been verified end to end.
+            </p>
+            <div class="course-list">
+              <span class="tag">Python</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">API Prototyping</span>
+            </div>
+            <a class="project-link" href="https://github.com/BryanR-17/Multi-service-web-app" target="_blank" rel="noopener">View prototype -&gt;</a>
+          </article>
+
         </div>
       </div>
     </section>
@@ -879,19 +918,19 @@
         <div class="skills-grid">
           <div class="skill-box">
             <h3>Languages</h3>
-            <p>Python, SQL, JavaScript, R, MATLAB, HTML, CSS</p>
+            <p>Python, JavaScript, SQL (SQLBolt coursework), HTML, CSS</p>
           </div>
           <div class="skill-box">
             <h3>AI & Data</h3>
-            <p>Machine learning, EDA, regression, classification, clustering, model evaluation, feature extraction</p>
+            <p>AI response evaluation, data cleaning, exploratory analysis, regression, classification, model benchmarking</p>
           </div>
           <div class="skill-box">
             <h3>Libraries</h3>
-            <p>Pandas, NumPy, SciPy, scikit-learn, PyTorch, TensorFlow, MNE</p>
+            <p>Pandas, NumPy, SciPy, scikit-learn, PyTorch, Matplotlib, Seaborn, Phaser 3</p>
           </div>
           <div class="skill-box">
             <h3>Workflow</h3>
-            <p>GitHub, Linux, Jupyter, VS Code, documentation, debugging, testing, process improvement</p>
+            <p>Excel (formulas, PivotTables, slicers), GitHub, Jupyter, VS Code, browser debugging, testing, documentation</p>
           </div>
         </div>
       </div>
@@ -901,10 +940,10 @@
       <div class="container">
         <div class="contact-card">
           <p class="label">Contact</p>
-          <h2>Seeking an entry-level technical role with room to contribute and grow.</h2>
+          <h2>Open to early-career technical roles.</h2>
           <p>
-            I bring careful execution, practical technical range, and a steady learning mindset across AI, data,
-            software, testing, and documentation-focused work.
+            I'm interested in AI evaluation, data analysis, and software roles where I can investigate problems,
+            test solutions, and communicate findings clearly.
           </p>
           <div class="contact-actions">
             <a class="btn" href="mailto:ramirezbryan235@gmail.com">Email</a>
